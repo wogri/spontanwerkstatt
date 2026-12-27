@@ -1,4 +1,4 @@
-{{ $photos := site.Data.photos }}
+{{ $photos := hugo.Data.photos }}
 {{ range $index, $photo := $photos }}
 <!-- Modal {{ add $index 1 }}-->
 <div class="portfolio-modal modal fade" id="portfolioModal{{ add $index 1 }}" tabindex="-1" role="dialog" aria-hidden="true">

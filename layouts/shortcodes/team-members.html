@@ -1,4 +1,4 @@
-{{ $members := site.Data.team }}
+{{ $members := hugo.Data.team }}
 {{ range $index, $member := $members }}
     {{ if eq (mod $index 3) 0 }}
         <div class="row">
